@@ -1,1 +1,1 @@
-Welcome to the xdmbwikis wiki!
+# 闲（的）蛋（疼） 面板（二开）
